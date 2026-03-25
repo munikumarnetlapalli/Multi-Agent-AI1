@@ -44,7 +44,7 @@ Code snippet
 GOOGLE_API_KEY=your_gemini_key_here
 SERPER_API_KEY=your_serper_key_here
 OTEL_SDK_DISABLED=true
-4. Usage
+###4. Usage
 Bash
 python main.py
 📈 Technical Implementation Details
