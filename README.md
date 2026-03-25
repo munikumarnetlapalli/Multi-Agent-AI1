@@ -47,7 +47,7 @@ OTEL_SDK_DISABLED=true
 ###4. Usage
 Bash
 python main.py
-📈 Technical Implementation Details
+###📈 Technical Implementation Details
 Framework: CrewAI (Multi-agent orchestration)
 
 Model: Google Gemini 3.0  (via crewai.LLM)
@@ -55,3 +55,13 @@ Model: Google Gemini 3.0  (via crewai.LLM)
 Search Engine: Serper.dev API
 
 Process Flow: Sequential (Researcher ➡️ Writer ➡️ Communicator)
+###📈 Technical Stack
+Orchestration Framework: CrewAI 1.x
+
+Inference Engine: Google Gemini 3.0 Flash (via crewai.LLM)
+
+Search Tool: Serper.dev API
+
+Execution Logic: Sequential Process Management
+
+
